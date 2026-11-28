@@ -1,12 +1,762 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>Page Title</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz (Chu / Freakurr) - Editorial Bento Grid Portfolio">
+  <title>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 20px 16px 40px 16px;
+      background-color: #07070a;
+      color: #f3f3f6;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, sans-serif;
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .bento-wrapper {
+      max-width: 1220px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .card {
+      border-radius: 18px;
+      padding: 28px 26px;
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+    }
+
+    .card-dark {
+      background-color: #0c0c10;
+      border: 1px solid #24242e;
+      color: #f3f3f6;
+    }
+
+    .card-dark:hover {
+      border-color: #4c2d73;
+    }
+
+    .card-light {
+      background-color: #f3f3f6;
+      border: 1px solid #dcdce2;
+      color: #111116;
+    }
+
+    .eyebrow {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      margin: 0 0 14px 0;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .card-dark .eyebrow {
+      color: #a1a1b5;
+    }
+
+    .card-light .eyebrow {
+      color: #6b6b7b;
+    }
+
+    .star-icon {
+      color: #c084fc;
+      font-size: 0.95rem;
+      line-height: 1;
+    }
+
+    .serif-title {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-weight: 400;
+      font-size: 2.05rem;
+      line-height: 1.15;
+      letter-spacing: -0.02em;
+      margin: 0 0 16px 0;
+    }
+
+    .serif-accent {
+      font-style: italic;
+      color: #a855f7;
+    }
+
+    .card-light .serif-accent {
+      color: #7e22ce;
+    }
+
+    .body-copy {
+      font-size: 0.92rem;
+      margin: 0 0 18px 0;
+    }
+
+    .card-dark .body-copy {
+      color: #a1a1b5;
+    }
+
+    .card-light .body-copy {
+      color: #454552;
+    }
+
+    .highlight-inline {
+      font-weight: 600;
+      color: #c084fc;
+    }
+
+    .card-light .highlight-inline {
+      color: #6b21a8;
+    }
+
+    .nav-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+      padding-top: 12px;
+      border-top: 1px solid #1e1e26;
+    }
+
+    .nav-pill {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #e4e4ec;
+      background-color: #14141b;
+      border: 1px solid #292936;
+      border-radius: 999px;
+      padding: 6px 12px;
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      transition: all 0.2s ease;
+    }
+
+    .nav-pill:hover {
+      border-color: #a855f7;
+      color: #ffffff;
+      background-color: #1f162e;
+    }
+
+    .arrow-up-right {
+      color: #c084fc;
+      font-size: 0.85rem;
+    }
+
+    .hero-card {
+      grid-column: 2;
+      grid-row: 1 / span 2;
+      padding: 0;
+      min-height: 680px;
+      background-color: #0c0c10;
+      border: 1px solid #2a2438;
+    }
+
+    .hero-top-notch {
+      position: absolute;
+      top: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      background-color: #07070a;
+      border-bottom-left-radius: 16px;
+      border-bottom-right-radius: 16px;
+      padding: 6px 22px 8px 22px;
+      z-index: 3;
+      color: #f3f3f6;
+      font-size: 0.95rem;
+      border-bottom: 1px solid #24242e;
+      border-left: 1px solid #24242e;
+      border-right: 1px solid #24242e;
+    }
+
+    .hero-media {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      z-index: 1;
+      filter: contrast(1.06) brightness(0.92);
+    }
+
+    .hero-overlay {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      background:
+        radial-gradient(circle at 50% 28%, rgba(168, 85, 247, 0.22) 0%, transparent 55%),
+        linear-gradient(180deg, rgba(7, 7, 10, 0.15) 0%, rgba(7, 7, 10, 0.45) 52%, rgba(7, 7, 10, 0.96) 86%, #07070a 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      text-align: center;
+      padding: 36px 24px 30px 24px;
+    }
+
+    .hero-star {
+      font-size: 1.8rem;
+      color: #f3f3f6;
+      margin-bottom: 4px;
+      text-shadow: 0 0 20px rgba(192, 132, 252, 0.8);
+    }
+
+    .hero-name {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-weight: 400;
+      font-size: 3.4rem;
+      line-height: 1;
+      letter-spacing: -0.03em;
+      margin: 0 0 10px 0;
+      color: #ffffff;
+    }
+
+    .hero-full-name {
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: #d8b4fe;
+      margin: 0 0 6px 0;
+    }
+
+    .hero-sub {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #a1a1b5;
+      margin: 0 0 14px 0;
+    }
+
+    .hero-year {
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.35em;
+      color: #e4e4ec;
+      margin: 0;
+    }
+
+    .clean-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .clean-list li {
+      padding: 11px 0;
+      border-bottom: 1px solid #dcdce4;
+      font-size: 0.86rem;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .clean-list li:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .list-icon {
+      color: #7e22ce;
+      font-weight: 700;
+      font-size: 0.9rem;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .edu-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.82rem;
+      margin-top: 6px;
+    }
+
+    .edu-table th {
+      text-align: left;
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #6b6b7b;
+      padding: 8px 6px;
+      border-bottom: 1.5px solid #111116;
+    }
+
+    .edu-table td {
+      padding: 10px 6px;
+      border-bottom: 1px solid #dcdce4;
+      vertical-align: top;
+      color: #1f1f27;
+    }
+
+    .edu-table tr:last-child td {
+      border-bottom: none;
+    }
+
+    .goals-card {
+      background:
+        radial-gradient(circle at 50% 44%, rgba(168, 85, 247, 0.22) 0%, rgba(12, 12, 16, 0.95) 64%),
+        #0c0c10;
+    }
+
+    .ring-visual {
+      width: 158px;
+      height: 158px;
+      border-radius: 50%;
+      margin: 4px auto 16px auto;
+      border: 2px solid rgba(192, 132, 252, 0.75);
+      box-shadow:
+        0 0 28px rgba(168, 85, 247, 0.45),
+        inset 0 0 24px rgba(168, 85, 247, 0.35);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 14px;
+      background: radial-gradient(circle, rgba(24, 16, 38, 0.85) 0%, rgba(10, 10, 14, 0.96) 100%);
+    }
+
+    .ring-visual span {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 0.88rem;
+      color: #f3f3f6;
+      line-height: 1.45;
+    }
+
+    .goals-ol {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 0.86rem;
+      color: #c4c4d4;
+    }
+
+    .goals-ol li {
+      margin-bottom: 8px;
+    }
+
+    .goals-ol li::marker {
+      color: #c084fc;
+      font-weight: 700;
+    }
+
+    .year-card {
+      flex-direction: row;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 24px;
+    }
+
+    .big-year {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 2.55rem;
+      line-height: 0.92;
+      color: #a855f7;
+      margin: 0;
+      letter-spacing: -0.03em;
+    }
+
+    .year-tagline {
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #d4d4e0;
+      margin: 0;
+      max-width: 170px;
+    }
+
+    .cta-card {
+      background:
+        radial-gradient(circle at 85% 30%, rgba(168, 85, 247, 0.34) 0%, rgba(12, 12, 16, 0.96) 68%),
+        #0c0c10;
+    }
+
+    .cta-title {
+      font-family: Georgia, "Times New Roman", Times, serif;
+      font-size: 1.65rem;
+      line-height: 1.18;
+      font-weight: 400;
+      margin: 0 0 16px 0;
+      color: #ffffff;
+    }
+
+    .cta-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      align-items: center;
+    }
+
+    .cta-link {
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #f3f3f6;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cta-link:hover {
+      color: #d8b4fe;
+    }
+
+    .circle-arrow {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background-color: #a855f7;
+      color: #07070a;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.8rem;
+      font-weight: 800;
+    }
+
+    .ext-link {
+      color: #7e22ce;
+      font-weight: 600;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(126, 34, 206, 0.35);
+    }
+
+    .ext-link:hover {
+      color: #581c87;
+      border-bottom-color: #581c87;
+    }
+
+    .gallery-section-card {
+      grid-column: 1 / -1;
+      padding: 28px 26px;
+    }
+
+    .gallery-header-flex {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 20px;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 14px;
+    }
+
+    .gallery-item {
+      background-color: #121218;
+      border: 1px solid #262633;
+      border-radius: 14px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+    }
+
+    .gallery-item:hover {
+      border-color: #a855f7;
+      transform: translateY(-2px);
+    }
+
+    .gallery-thumb {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 1px solid #2e2e3d;
+      display: block;
+      background-color: #09090d;
+    }
+
+    .gallery-meta {
+      padding: 10px 4px 2px 4px;
+    }
+
+    .gallery-tag {
+      font-size: 0.68rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c084fc;
+      margin: 0 0 3px 0;
+    }
+
+    .gallery-caption {
+      font-size: 0.86rem;
+      font-weight: 500;
+      color: #e4e4ec;
+      margin: 0;
+    }
+
+    @media (max-width: 980px) {
+      .bento-wrapper {
+        grid-template-columns: 1fr;
+      }
+
+      .hero-card {
+        grid-column: 1;
+        grid-row: auto;
+        min-height: 520px;
+      }
+
+      .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      .gallery-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
 </head>
 <body>
+  <div class="bento-wrapper">
 
-<h1>My First WEBPROG Heading</h1>
-<p>My first paragraph.</p>
+    <div id="about-section" class="card card-dark">
+      <div>
+        <p class="eyebrow"><span class="star-icon">&#10022;</span> FREAKURR / CHU</p>
+        <h2 class="serif-title">Building <span class="serif-accent">secure software</span>, crafting digital experiences.</h2>
+        <p class="body-copy">
+          3rd-year <span class="highlight-inline">BSCS-SF</span> student at <a href="https://www.apc.edu.ph/" target="_blank" rel="noopener noreferrer" style="color: #d8b4fe; text-decoration: underline;">Asia Pacific College</a> in Para&ntilde;aque City, Philippines. Focused on cybersecurity, simulation modeling, video editing, and disciplined training.
+        </p>
+      </div>
+      <div class="nav-grid">
+        <a href="#about-section" class="nav-pill" title="Jump to About Me">About <span class="arrow-up-right">&#8599;</span></a>
+        <a href="#education-section" class="nav-pill" title="Jump to Education">Education <span class="arrow-up-right">&#8599;</span></a>
+        <a href="#experience-section" class="nav-pill" title="Jump to IT Experience">Projects <span class="arrow-up-right">&#8599;</span></a>
+        <a href="#hobbies-section" class="nav-pill" title="Jump to Hobbies">Hobbies <span class="arrow-up-right">&#8599;</span></a>
+        <a href="#goals-section" class="nav-pill" title="Jump to Goals">Goals <span class="arrow-up-right">&#8599;</span></a>
+        <a href="#gallery-section" class="nav-pill" title="Jump to Picture Gallery">Gallery <span class="arrow-up-right">&#8599;</span></a>
+      </div>
+    </div>
 
+    <div class="card hero-card">
+      <div class="hero-top-notch">&#10022;</div>
+      <img
+        src="gym.jpg"
+        onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22460%22 height=%22680%22 viewBox=%220 0 460 680%22><defs><radialGradient id=%22g%22 cx=%2250%25%22 cy=%2238%25%22 r=%2260%25%22><stop offset=%220%25%22 stop-color=%22%23581c87%22 stop-opacity=%220.65%22/><stop offset=%22100%25%22 stop-color=%22%2309090d%22 stop-opacity=%221%22/></radialGradient></defs><rect width=%22460%22 height=%22680%22 fill=%22url(%23g)%22/><circle cx=%22230%22 cy=%22230%22 r=%22110%22 fill=%22none%22 stroke=%22%23a855f7%22 stroke-width=%221.5%22 stroke-opacity=%220.5%22/><text x=%22230%22 y=%22225%22 fill=%22%23e9d5ff%22 font-family=%22Georgia,serif%22 font-size=%2220%22 text-anchor=%22middle%22>GYM.JPG HERO</text><text x=%22230%22 y=%22250%22 fill=%22%23a1a1b5%22 font-family=%22sans-serif%22 font-size=%2211%22 letter-spacing=%222%22 text-anchor=%22middle%22>UPLOAD GYM.JPG TO GITHUB</text></svg>';"
+        alt="Carlrich Lauren Nipas Dela Cruz gym mirror portrait in a black tank top and gray sweatpants"
+        class="hero-media"
+        width="460"
+        height="680"
+      >
+      <div class="hero-overlay">
+        <div class="hero-star">&#10022;</div>
+        <h1 class="hero-name" title="Personal Profile Heading">Carlrich</h1>
+        <p class="hero-full-name">Carlrich Lauren Nipas Dela Cruz</p>
+        <p class="hero-sub">PERSONAL PROFILE WEB PAGE &bull; CHU / FREAKURR</p>
+        <p class="hero-year">2026</p>
+      </div>
+    </div>
+
+    <div id="experience-section" class="card card-light">
+      <div>
+        <p class="eyebrow">/ IT EXPERIENCE</p>
+        <h2 class="serif-title">Core builds &amp; <span class="serif-accent">technical</span> projects.</h2>
+        <ul class="clean-list">
+          <li>
+            <span class="list-icon">&#9672;</span>
+            <span><span class="highlight-inline">AES-Encrypted File Vault ("Jester's Hat")</span> &ndash; Python &amp; Tkinter group project</span>
+          </li>
+          <li>
+            <span class="list-icon">&#9672;</span>
+            <span><span class="highlight-inline">Social Network Misinformation Cascade Simulation (MODESIM)</span> &ndash; Python agent-based modeling project</span>
+          </li>
+          <li>
+            <span class="list-icon">&#9672;</span>
+            <span><span class="highlight-inline">Vulnerability Assessment &amp; Web/Database Projects</span> &ndash; Kali Linux / Greenbone (OpenVAS), MySQL Workbench, React &amp; Vite</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div id="education-section" class="card card-light">
+      <div>
+        <p class="eyebrow">/ EDUCATION &amp; ACHIEVEMENTS</p>
+        <h2 class="serif-title">Academic path &amp; <span class="serif-accent">credentials.</span></h2>
+        <table class="edu-table">
+          <thead>
+            <tr>
+              <th scope="col">Program / Credential</th>
+              <th scope="col">Institution</th>
+              <th scope="col">Period</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><span class="highlight-inline">BSCS-SF</span> (Cybersecurity &amp; Forensics)</td>
+              <td>Asia Pacific College</td>
+              <td>2024&ndash;present</td>
+            </tr>
+            <tr>
+              <td>Senior High School Graduate</td>
+              <td>Universal College of Para&ntilde;aque</td>
+              <td>Completed</td>
+            </tr>
+            <tr>
+              <td>Notion Essentials Certification Badge</td>
+              <td>Notion</td>
+              <td>Sept 2025</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div id="goals-section" class="card card-dark goals-card">
+      <div>
+        <p class="eyebrow">/ GOALS IN LIFE / DREAM</p>
+        <div class="ring-visual">
+          <span>Security<br>Craft<br>Discipline</span>
+        </div>
+        <ol class="goals-ol">
+          <li>Grow as a computer science and cybersecurity professional while building impactful software and creative projects</li>
+          <li>Stay consistent in fitness, content creation, and technical craftsmanship while aiming big in tech</li>
+        </ol>
+      </div>
+    </div>
+
+    <div class="card card-dark year-card">
+      <h3 class="big-year">20<br>26</h3>
+      <p class="year-tagline">CONSISTENCY IN CODE, STRENGTH &amp; CREATION.</p>
+      <span class="star-icon" style="font-size: 1.35rem;">&#10022;</span>
+    </div>
+
+    <div id="hobbies-section" class="card card-light">
+      <div>
+        <p class="eyebrow">/ HOBBIES &amp; INTERESTS</p>
+        <ul class="clean-list">
+          <li>
+            <span class="list-icon">&#10022;</span>
+            <span>Weightlifting, powerlifting &amp; Push-Pull-Legs (PPL) training</span>
+          </li>
+          <li>
+            <span class="list-icon">&#10022;</span>
+            <span>Competitive Valorant (Immortal 3), Minecraft Java Edition &amp; TikTok Live streaming (<a href="https://www.tiktok.com/@freakurr" target="_blank" rel="noopener noreferrer" class="ext-link">@freakurr</a>)</span>
+          </li>
+          <li>
+            <span class="list-icon">&#10022;</span>
+            <span>Short-form video editing with CapCut &amp; Canva, PC building &amp; Pok&eacute;mon (Gengar)</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card card-dark cta-card">
+      <div>
+        <h3 class="cta-title">Let's build something <span class="serif-accent">extraordinary.</span></h3>
+        <div class="cta-links">
+          <a href="https://www.apc.edu.ph/" target="_blank" rel="noopener noreferrer" class="cta-link">
+            ASIA PACIFIC COLLEGE <span class="circle-arrow">&#8599;</span>
+          </a>
+          <a href="#gallery-section" class="cta-link" style="color: #c084fc;">
+            VIEW GALLERY &#8599;
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div id="gallery-section" class="card card-dark gallery-section-card">
+      <div class="gallery-header-flex">
+        <div>
+          <p class="eyebrow"><span class="star-icon">&#10022;</span> / PICTURE GALLERY</p>
+          <h2 class="serif-title" style="margin-bottom: 0;">Visual <span class="serif-accent">snapshots.</span></h2>
+        </div>
+        <p class="body-copy" style="margin: 0; font-size: 0.82rem;">Training, workstation setup, competitive rank &amp; live broadcast</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item">
+          <img
+            src="gym.jpg"
+            onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22220%22 viewBox=%220 0 300 220%22><rect width=%22300%22 height=%22220%22 fill=%22%2314141d%22/><text x=%22150%22 y=%22106%22 fill=%22%23e9d5ff%22 font-family=%22sans-serif%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22>GYM.JPG</text><text x=%22150%22 y=%22126%22 fill=%22%23a855f7%22 font-family=%22sans-serif%22 font-size=%2210%22 text-anchor=%22middle%22>STRENGTH &amp; PPL TRAINING</text></svg>';"
+            alt="Carlrich Lauren Nipas Dela Cruz taking a gym mirror photo in a black tank top and gray sweatpants beside cable machines"
+            class="gallery-thumb"
+            width="300"
+            height="220"
+          >
+          <div class="gallery-meta">
+            <p class="gallery-tag">01 // FITNESS</p>
+            <p class="gallery-caption">Gym &amp; Strength Training</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="setup.jpg"
+            onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22220%22 viewBox=%220 0 300 220%22><rect width=%22300%22 height=%22220%22 fill=%22%2314141d%22/><text x=%22150%22 y=%22106%22 fill=%22%23e9d5ff%22 font-family=%22sans-serif%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22>SETUP.JPG</text><text x=%22150%22 y=%22126%22 fill=%22%23a855f7%22 font-family=%22sans-serif%22 font-size=%2210%22 text-anchor=%22middle%22>DUAL-MONITOR DESK RIG</text></svg>';"
+            alt="Dual-monitor gaming and streaming desk setup with purple floral wallpapers, ring light, webcam, compact keyboard, and pink mouse"
+            class="gallery-thumb"
+            width="300"
+            height="220"
+          >
+          <div class="gallery-meta">
+            <p class="gallery-tag">02 // WORKSTATION</p>
+            <p class="gallery-caption">Dual-Monitor &amp; Streaming Desk</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="immo_3.png"
+            onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22220%22 viewBox=%220 0 300 220%22><rect width=%22300%22 height=%22220%22 fill=%22%2314141d%22/><text x=%22150%22 y=%22106%22 fill=%22%23e9d5ff%22 font-family=%22sans-serif%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22>IMMO_3.PNG</text><text x=%22150%22 y=%22126%22 fill=%22%23a855f7%22 font-family=%22sans-serif%22 font-size=%2210%22 text-anchor=%22middle%22>IMMORTAL 3 #4,644</text></svg>';"
+            alt="Valorant career screen showing Immortal 3 rank #4,644 and recent match history"
+            class="gallery-thumb"
+            width="300"
+            height="220"
+          >
+          <div class="gallery-meta">
+            <p class="gallery-tag">03 // VALORANT</p>
+            <p class="gallery-caption">Immortal 3 #4,644 Career</p>
+          </div>
+        </div>
+
+        <div class="gallery-item">
+          <img
+            src="stream.jpg"
+            onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22300%22 height=%22220%22 viewBox=%220 0 300 220%22><rect width=%22300%22 height=%22220%22 fill=%22%2314141d%22/><text x=%22150%22 y=%22106%22 fill=%22%23e9d5ff%22 font-family=%22sans-serif%22 font-size=%2214%22 font-weight=%22bold%22 text-anchor=%22middle%22>STREAM.JPG</text><text x=%22150%22 y=%22126%22 fill=%22%23a855f7%22 font-family=%22sans-serif%22 font-size=%2210%22 text-anchor=%22middle%22>TIKTOK LIVE // @FREAKURR</text></svg>';"
+            alt="Livestream layout showing camera view with Immortal 3 204 RR badge and Valorant lobby screen"
+            class="gallery-thumb"
+            width="300"
+            height="220"
+          >
+          <div class="gallery-meta">
+            <p class="gallery-tag">04 // BROADCAST</p>
+            <p class="gallery-caption">TikTok Live &amp; Rank Overlay</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
 </body>
 </html>
