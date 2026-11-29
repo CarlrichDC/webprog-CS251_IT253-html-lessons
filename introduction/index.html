@@ -6,80 +6,82 @@
   <title>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</title>
   <link rel="stylesheet" href="css/grid.css">
 </head>
-<body>
-  <div class="grid-shell">
-    <header class="grid-banner">
-      <div class="banner-head">
-        <h1>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
-        <span class="tag-pill">CSS Grid Integrated</span>
-      </div>
-      <nav class="quick-grid" aria-label="Profile sections">
-        <a href="#about">About Me</a>
-        <a href="#goals">Goals</a>
+<body id="top">
+  <header class="bento-topbar">
+    <div class="bento-topbar-inner">
+      <div class="bento-brand">Carlrich Lauren Nipas Dela Cruz</div>
+      <nav class="bento-nav" aria-label="Bento sections">
+        <a href="#about">About</a>
         <a href="#education">Education</a>
-        <a href="#experience">IT Experience</a>
+        <a href="#experience">Experience</a>
         <a href="#hobbies">Hobbies</a>
-        <a href="#gallery">Picture Gallery</a>
+        <a href="#goals">Goals</a>
+        <a href="#gallery">Gallery</a>
       </nav>
-    </header>
+    </div>
+  </header>
 
-    <section class="grid-box span-3" id="about">
-      <h2>About Me</h2>
-      <p>3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, focusing on cybersecurity, software development, fitness, and content creation.</p>
+  <main class="bento-board">
+    <section class="bento-tile tile-2x1 bento-hero" id="about">
+      <img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz" class="bento-avatar">
+      <div>
+        <p class="bento-label">Bento Profile</p>
+        <h1 class="bento-title">Hello, I&apos;m Carlrich.</h1>
+        <p class="bento-lead">3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, focused on cybersecurity, software development, fitness, and content creation.</p>
+      </div>
     </section>
 
-    <section class="grid-box span-3" id="goals">
-      <h2>Goals In Life / Dream</h2>
-      <p>Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
-    </section>
-
-    <section class="grid-box span-2" id="education">
-      <h2>Education</h2>
-      <ul>
-        <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
-        <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
-      </ul>
-    </section>
-
-    <section class="grid-box span-2" id="experience">
-      <h2>IT Experience</h2>
-      <ul>
+    <section class="bento-tile tile-1x2" id="experience">
+      <div>
+        <p class="bento-label">01 / Experience</p>
+        <h2 class="bento-heading">IT Experience</h2>
+      </div>
+      <ul class="bento-list">
         <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
         <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
         <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
       </ul>
     </section>
 
-    <section class="grid-box span-2" id="hobbies">
-      <h2>Hobbies</h2>
-      <ul>
+    <section class="bento-tile" id="education">
+      <p class="bento-label">02 / Education</p>
+      <h2 class="bento-heading">Education</h2>
+      <ul class="bento-list">
+        <li>BSCS-SF &ndash; Asia Pacific College</li>
+        <li>Senior High School &ndash; Universal College of Para&ntilde;aque</li>
+      </ul>
+    </section>
+
+    <section class="bento-tile" id="goals">
+      <p class="bento-label">03 / Goals</p>
+      <h2 class="bento-heading">Goals In Life / Dream</h2>
+      <p class="bento-text">Grow as a computer science and cybersecurity professional, build useful projects, and stay consistent in fitness and tech.</p>
+    </section>
+
+    <section class="bento-tile tile-2x1" id="hobbies">
+      <p class="bento-label">04 / Hobbies</p>
+      <h2 class="bento-heading">Hobbies &amp; Interests</h2>
+      <ul class="bento-list">
         <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
         <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
         <li>Video editing, PC hardware, and Pok&eacute;mon</li>
       </ul>
     </section>
 
-    <section class="grid-box span-all" id="gallery">
-      <h2>Picture Gallery</h2>
-      <div class="photo-matrix">
-        <div class="photo-tile">
-          <img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym mirror photo" class="photo-thumb">
-          <p class="photo-label">gym.jpg</p>
-        </div>
-        <div class="photo-tile">
-          <img src="setup.jpg" alt="Dual-monitor streaming and gaming desk setup" class="photo-thumb">
-          <p class="photo-label">setup.jpg</p>
-        </div>
-        <div class="photo-tile">
-          <img src="immo_3.png" alt="Valorant Immortal 3 rank screen" class="photo-thumb">
-          <p class="photo-label">immo_3.png</p>
-        </div>
-        <div class="photo-tile">
-          <img src="stream.jpg" alt="Livestream overlay and gameplay view" class="photo-thumb">
-          <p class="photo-label">stream.jpg</p>
-        </div>
+    <section class="bento-tile tile-2x1" id="gallery">
+      <p class="bento-label">05 / Bento Gallery</p>
+      <h2 class="bento-heading">Picture Gallery</h2>
+      <div class="bento-gallery-grid">
+          <div class="bento-photo-cell"><img src="setup.jpg" alt="setup.jpg" class="bento-img"></div>
+          <div class="bento-photo-cell"><img src="immo_3.png" alt="immo_3.png" class="bento-img"></div>
+          <div class="bento-photo-cell bento-photo-cell--wide"><img src="stream.jpg" alt="stream.jpg" class="bento-img"></div>
       </div>
     </section>
-  </div>
+  </main>
+
+  <footer class="bento-footer">
+    <span>&copy; 2026 Carlrich Lauren Nipas Dela Cruz</span>
+    <a href="#top" class="bento-top-link">Back to top &uarr;</a>
+  </footer>
 </body>
 </html>
