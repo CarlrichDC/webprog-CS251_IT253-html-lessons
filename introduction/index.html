@@ -4,40 +4,87 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</title>
+  <link rel="stylesheet" href="css/rwd.css">
 </head>
-<body>
-  <h1>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
+<body id="top">
+  <div class="rwd-wrapper">
+    <header class="rwd-panel rwd-header">
+      <div class="rwd-title-row">
+        <h1 class="rwd-title">Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
+        <span class="rwd-pill">Responsive Web Design</span>
+      </div>
+      <nav class="rwd-nav" aria-label="Profile navigation">
+        <a href="#about">About Me</a>
+        <a href="#goals">Goals</a>
+        <a href="#education">Education</a>
+        <a href="#experience">IT Experience</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#gallery">Picture Gallery</a>
+      </nav>
+    </header>
 
-  <h2>About Me</h2>
-  <p>3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, Philippines, focusing on cybersecurity, software development, fitness, and content creation.</p>
+    <section class="rwd-panel rwd-about" id="about">
+      <h2 class="rwd-heading">About Me</h2>
+      <p class="rwd-copy">3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, focusing on cybersecurity, software development, fitness, and content creation.</p>
+    </section>
 
-  <h2>Education</h2>
-  <ul>
-    <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
-    <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
-  </ul>
+    <section class="rwd-panel rwd-goals" id="goals">
+      <h2 class="rwd-heading">Goals In Life / Dream</h2>
+      <p class="rwd-copy">Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
+    </section>
 
-  <h2>IT Experience</h2>
-  <ul>
-    <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
-    <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
-    <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
-  </ul>
+    <section class="rwd-panel rwd-edu" id="education">
+      <h2 class="rwd-heading">Education</h2>
+      <ul class="rwd-list">
+        <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
+        <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
+      </ul>
+    </section>
 
-  <h2>Hobbies</h2>
-  <ul>
-    <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
-    <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
-    <li>Video editing, PC hardware, and Pok&eacute;mon</li>
-  </ul>
+    <section class="rwd-panel rwd-exp" id="experience">
+      <h2 class="rwd-heading">IT Experience</h2>
+      <ul class="rwd-list">
+        <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
+        <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
+        <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
+      </ul>
+    </section>
 
-  <h2>Goals In Life / Dream</h2>
-  <p>Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
+    <section class="rwd-panel rwd-hobbies" id="hobbies">
+      <h2 class="rwd-heading">Hobbies</h2>
+      <ul class="rwd-list">
+        <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
+        <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
+        <li>Video editing, PC hardware, and Pok&eacute;mon</li>
+      </ul>
+    </section>
 
-  <h2>Picture Gallery</h2>
-    <p><img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym mirror photo" width="320"></p>
-    <p><img src="setup.jpg" alt="Dual-monitor streaming and gaming desk setup" width="320"></p>
-    <p><img src="immo_3.png" alt="Valorant Immortal 3 rank screen" width="320"></p>
-    <p><img src="stream.jpg" alt="Livestream overlay and gameplay view" width="320"></p>
+    <section class="rwd-panel rwd-gallery-box" id="gallery">
+      <h2 class="rwd-heading">Picture Gallery</h2>
+      <div class="rwd-gallery">
+        <figure class="rwd-photo-card">
+          <img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym photo" class="rwd-img">
+          <figcaption class="rwd-caption">gym.jpg</figcaption>
+        </figure>
+        <figure class="rwd-photo-card">
+          <img src="setup.jpg" alt="Streaming and coding desk setup" class="rwd-img">
+          <figcaption class="rwd-caption">setup.jpg</figcaption>
+        </figure>
+        <figure class="rwd-photo-card">
+          <img src="immo_3.png" alt="Valorant Immortal 3 rank screenshot" class="rwd-img">
+          <figcaption class="rwd-caption">immo_3.png</figcaption>
+        </figure>
+        <figure class="rwd-photo-card">
+          <img src="stream.jpg" alt="Livestream gameplay view" class="rwd-img">
+          <figcaption class="rwd-caption">stream.jpg</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <footer class="rwd-panel rwd-footer">
+      <span>&copy; 2026 Carlrich Lauren Nipas Dela Cruz</span>
+      <a href="#top">Back to top &uarr;</a>
+    </footer>
+  </div>
 </body>
 </html>
