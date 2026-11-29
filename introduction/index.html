@@ -4,40 +4,193 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      background-color: #12091f;
+      color: #f5ecff;
+    }
+    .page-container {
+      max-width: 960px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .header-box {
+      background-color: #1e1035;
+      border: 1px solid #5a2d82;
+      border-left: 6px solid #e11d48;
+      border-radius: 10px;
+      padding: 20px 24px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 1.55rem;
+      color: #ffffff;
+    }
+    h2 {
+      margin: 0 0 8px 0;
+      font-size: 1.2rem;
+      color: #fb7185;
+    }
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .nav-row a {
+      color: #f472b6;
+      text-decoration: none;
+      background-color: #2a1548;
+      border: 1px solid #6b369c;
+      padding: 6px 12px;
+      border-radius: 6px;
+      font-weight: bold;
+      font-size: 0.92rem;
+    }
+    .nav-row a:hover {
+      background-color: #3b1e63;
+      color: #ffffff;
+    }
+    .flex-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+    .flex-card {
+      flex: 1 1 280px;
+      background-color: #190e2b;
+      border: 1px solid #472269;
+      border-radius: 10px;
+      padding: 18px 22px;
+    }
+    ul {
+      margin: 0;
+      padding-left: 20px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    .gallery-box {
+      background-color: #190e2b;
+      border: 1px solid #472269;
+      border-radius: 10px;
+      padding: 18px 22px;
+    }
+    .gallery-flex {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 10px;
+    }
+    .gallery-item {
+      flex: 1 1 210px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 10px;
+      background-color: #22133a;
+    }
+    .gallery-img {
+      width: 100%;
+      height: 190px;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid #e11d48;
+    }
+    .gallery-label {
+      margin: 8px 0 0 0;
+      font-size: 0.88rem;
+      color: #e9d5ff;
+      word-break: break-word;
+    }
+  </style>
 </head>
 <body>
-  <h1>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
+  <div class="page-container">
+    <div class="header-box">
+      <h1>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
+      <div class="nav-row">
+        <a href="#about">About Me</a>
+        <a href="#education">Education</a>
+        <a href="#experience">IT Experience</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#goals">Goals</a>
+        <a href="#gallery">Picture Gallery</a>
+      </div>
+    </div>
 
-  <h2>About Me</h2>
-  <p>3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, Philippines, focusing on cybersecurity, software development, fitness, and content creation.</p>
+    <div class="flex-row">
+      <div class="flex-card" id="about">
+        <h2>About Me</h2>
+        <p>3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, focusing on cybersecurity, software development, fitness, and content creation.</p>
+      </div>
 
-  <h2>Education</h2>
-  <ul>
-    <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
-    <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
-  </ul>
+      <div class="flex-card" id="goals">
+        <h2>Goals In Life / Dream</h2>
+        <p>Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
+      </div>
+    </div>
 
-  <h2>IT Experience</h2>
-  <ul>
-    <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
-    <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
-    <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
-  </ul>
+    <div class="flex-row">
+      <div class="flex-card" id="education">
+        <h2>Education</h2>
+        <ul>
+          <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
+          <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
+        </ul>
+      </div>
 
-  <h2>Hobbies</h2>
-  <ul>
-    <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
-    <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
-    <li>Video editing, PC hardware, and Pok&eacute;mon</li>
-  </ul>
+      <div class="flex-card" id="experience">
+        <h2>IT Experience</h2>
+        <ul>
+          <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
+          <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
+          <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
+        </ul>
+      </div>
 
-  <h2>Goals In Life / Dream</h2>
-  <p>Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
+      <div class="flex-card" id="hobbies">
+        <h2>Hobbies</h2>
+        <ul>
+          <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
+          <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
+          <li>Video editing, PC hardware, and Pok&eacute;mon</li>
+        </ul>
+      </div>
+    </div>
 
-  <h2>Picture Gallery</h2>
-    <p><img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym mirror photo" width="320"></p>
-    <p><img src="setup.jpg" alt="Dual-monitor streaming and gaming desk setup" width="320"></p>
-    <p><img src="immo_3.png" alt="Valorant Immortal 3 rank screen" width="320"></p>
-    <p><img src="stream.jpg" alt="Livestream overlay and gameplay view" width="320"></p>
+    <div class="gallery-box" id="gallery">
+      <h2>Picture Gallery</h2>
+      <div class="gallery-flex">
+      <div class="flex-card gallery-item">
+        <img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym mirror photo" class="gallery-img">
+        <p class="gallery-label">gym.jpg</p>
+      </div>
+      <div class="flex-card gallery-item">
+        <img src="setup.jpg" alt="Dual-monitor streaming and gaming desk setup" class="gallery-img">
+        <p class="gallery-label">setup.jpg</p>
+      </div>
+      <div class="flex-card gallery-item">
+        <img src="immo_3.png" alt="Valorant Immortal 3 rank screen" class="gallery-img">
+        <p class="gallery-label">immo_3.png</p>
+      </div>
+      <div class="flex-card gallery-item">
+        <img src="stream.jpg" alt="Livestream overlay and gameplay view" class="gallery-img">
+        <p class="gallery-label">stream.jpg</p>
+      </div>
+      </div>
+    </div>
+  </div>
 </body>
 </html>
