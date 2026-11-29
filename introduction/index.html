@@ -4,40 +4,82 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</title>
+  <link rel="stylesheet" href="css/grid.css">
 </head>
 <body>
-  <h1>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
+  <div class="grid-page">
+    <header class="grid-header">
+      <div class="header-bar">
+        <h1>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
+        <span class="grid-badge">CSS Grid Layout</span>
+      </div>
+      <nav class="grid-nav" aria-label="Profile sections">
+        <a href="#about">About Me</a>
+        <a href="#goals">Goals</a>
+        <a href="#education">Education</a>
+        <a href="#experience">IT Experience</a>
+        <a href="#hobbies">Hobbies</a>
+        <a href="#gallery">Picture Gallery</a>
+      </nav>
+    </header>
 
-  <h2>About Me</h2>
-  <p>3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, Philippines, focusing on cybersecurity, software development, fitness, and content creation.</p>
+    <section class="grid-card" id="about">
+      <h2>About Me</h2>
+      <p>3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, focusing on cybersecurity, software development, fitness, and content creation.</p>
+    </section>
 
-  <h2>Education</h2>
-  <ul>
-    <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
-    <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
-  </ul>
+    <section class="grid-card" id="goals">
+      <h2>Goals In Life / Dream</h2>
+      <p>Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
+    </section>
 
-  <h2>IT Experience</h2>
-  <ul>
-    <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
-    <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
-    <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
-  </ul>
+    <section class="grid-card" id="education">
+      <h2>Education</h2>
+      <ul>
+        <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
+        <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
+      </ul>
+    </section>
 
-  <h2>Hobbies</h2>
-  <ul>
-    <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
-    <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
-    <li>Video editing, PC hardware, and Pok&eacute;mon</li>
-  </ul>
+    <section class="grid-card" id="experience">
+      <h2>IT Experience</h2>
+      <ul>
+        <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
+        <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
+        <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
+      </ul>
+    </section>
 
-  <h2>Goals In Life / Dream</h2>
-  <p>Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
+    <section class="grid-card" id="hobbies">
+      <h2>Hobbies</h2>
+      <ul>
+        <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
+        <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
+        <li>Video editing, PC hardware, and Pok&eacute;mon</li>
+      </ul>
+    </section>
 
-  <h2>Picture Gallery</h2>
-    <p><img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym mirror photo" width="320"></p>
-    <p><img src="setup.jpg" alt="Dual-monitor streaming and gaming desk setup" width="320"></p>
-    <p><img src="immo_3.png" alt="Valorant Immortal 3 rank screen" width="320"></p>
-    <p><img src="stream.jpg" alt="Livestream overlay and gameplay view" width="320"></p>
+    <section class="grid-card" id="gallery">
+      <h2>Picture Gallery</h2>
+      <div class="gallery-grid">
+        <div class="gallery-card">
+          <img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym mirror photo" class="gallery-photo">
+          <p class="gallery-caption">gym.jpg</p>
+        </div>
+        <div class="gallery-card">
+          <img src="setup.jpg" alt="Dual-monitor streaming and gaming desk setup" class="gallery-photo">
+          <p class="gallery-caption">setup.jpg</p>
+        </div>
+        <div class="gallery-card">
+          <img src="immo_3.png" alt="Valorant Immortal 3 rank screen" class="gallery-photo">
+          <p class="gallery-caption">immo_3.png</p>
+        </div>
+        <div class="gallery-card">
+          <img src="stream.jpg" alt="Livestream overlay and gameplay view" class="gallery-photo">
+          <p class="gallery-caption">stream.jpg</p>
+        </div>
+      </div>
+    </section>
+  </div>
 </body>
 </html>
