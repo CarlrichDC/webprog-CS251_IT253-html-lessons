@@ -3,164 +3,161 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Carlrich Lauren Nipas Dela Cruz | Bento Profile</title>
+  <title>Carlrich Lauren Nipas Dela Cruz | Personal Profile</title>
   <link rel="stylesheet" href="css/bento-profile.css" />
 </head>
-<body class="bento-stage">
-  <div class="stage-wrap">
-    <div class="dom-bar">
+<body class="wk03-bento-body">
+  <div class="bento-container">
+    <div class="dom-strip">
       <p id="demo">A Paragraph.</p>
-      <button type="button" class="btn-dom" onclick="myFunction()">Try it</button>
+      <button type="button" class="dom-try-btn" onclick="myFunction()">Try it</button>
     </div>
 
-    <div class="filter-bar" role="group" aria-label="Filter bento cards">
-      <button type="button" class="btn-chip active" onclick="filterBento('all', this)">All Bento</button>
-      <button type="button" class="btn-chip" onclick="filterBento('dev', this)">Dev &amp; Security</button>
-      <button type="button" class="btn-chip" onclick="filterBento('training', this)">PPL &amp; Stream</button>
-    </div>
-
-    <div class="bento-3col">
+    <div class="bento-top-grid">
       <!-- Left Column -->
-      <div class="col-stack">
-        <section class="tile tile-dark" data-group="all dev">
-          <div class="tile-eyebrow">Profile &amp; Stack</div>
-          <h2>Building <span class="hl-purple">clean builds</span>, shipping full-stack &amp; security tools</h2>
+      <div class="bento-col">
+        <section id="about" class="bento-box">
+          <div class="box-kicker">✦ Freakurr / Chu</div>
+          <h2 class="hero-title">Building secure <span>software,</span> crafting digital experiences.</h2>
           <p>
-            3rd-year BSCS-SF student at Asia Pacific College (Makati City), based in Parañaque.
-            I build web apps, Python scripts, and security labs.
+            3rd-year BSCS-SF student at Asia Pacific College in Parañaque City, Philippines.
+            Focused on cybersecurity, simulation modeling, web &amp; Python builds, video editing, and disciplined training.
           </p>
-          <div class="skill-grid">
-            <span class="skill-pill">HTML / CSS</span>
-            <span class="skill-pill">JavaScript</span>
-            <span class="skill-pill">React &amp; Vite</span>
-            <span class="skill-pill">Python</span>
-            <span class="skill-pill">MySQL</span>
-            <span class="skill-pill">Kali / Burp</span>
-          </div>
+          <nav class="nav-pills" aria-label="Section quick links">
+            <a class="nav-pill" href="#about">About ↗</a>
+            <a class="nav-pill" href="#education">Education ↗</a>
+            <a class="nav-pill" href="#projects">Projects ↗</a>
+            <a class="nav-pill" href="#hobbies">Hobbies ↗</a>
+            <a class="nav-pill" href="#goals">Goals ↗</a>
+            <a class="nav-pill" href="#gallery">Gallery ↗</a>
+          </nav>
         </section>
 
-        <section class="tile tile-light" data-group="all dev">
-          <div class="tile-eyebrow">Academic &amp; Builds</div>
-          <h2>Track record &amp; <span class="hl-purple">milestones.</span></h2>
-          <table class="record-table">
+        <section id="education" class="bento-box">
+          <div class="box-kicker">/ Education &amp; Achievements</div>
+          <h2 class="section-heading">Academic path &amp; <span>credentials.</span></h2>
+          <table class="edu-table">
             <thead>
               <tr>
-                <th>Focus</th>
-                <th>Details</th>
-                <th>Status</th>
+                <th>Program / Credential</th>
+                <th>Institution</th>
+                <th>Period</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>BSCS-SF</strong></td>
+                <td>BSCS-SF (Cybersecurity &amp; Forensics)</td>
                 <td>Asia Pacific College</td>
-                <td>3rd Year</td>
+                <td>2024–present</td>
               </tr>
               <tr>
-                <td><strong>MODESIM</strong></td>
-                <td>Misinformation &amp; AI sim</td>
+                <td>Senior High School Graduate</td>
+                <td>Universal College of Parañaque</td>
                 <td>Completed</td>
               </tr>
               <tr>
-                <td><strong>Jester's Hat</strong></td>
-                <td>AES file vault GUI</td>
-                <td>Built</td>
+                <td>Notion Essentials Certification Badge</td>
+                <td>Notion</td>
+                <td>Sept 2025</td>
               </tr>
             </tbody>
           </table>
         </section>
       </div>
 
-      <!-- Center Tall Portrait Column -->
-      <section class="tile tile-portrait" data-group="all training dev">
-        <img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz" />
-        <div class="portrait-scrim">
-          <h1 class="portrait-name">Carlrich</h1>
-          <div class="portrait-sub">Carlrich Lauren Nipas Dela Cruz</div>
-          <button type="button" class="btn-dom" onclick="focusCard('buildsCard')">Explore Builds ↓</button>
+      <!-- Center Portrait Column -->
+      <section class="portrait-box">
+        <img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz in the gym" />
+        <div class="portrait-overlay">
+          <h1>Carlrich</h1>
+          <div class="portrait-meta">
+            Carlrich Lauren Nipas Dela Cruz<br />
+            Personal Profile Web Page · Chu / Freakurr<br />
+            2026
+          </div>
         </div>
       </section>
 
       <!-- Right Column -->
-      <div class="col-stack">
-        <section id="buildsCard" class="tile tile-light" data-group="all dev">
-          <div class="tile-eyebrow">Current Projects</div>
-          <h2>Active builds in <span class="hl-purple">progress.</span></h2>
-          <ul class="feature-list">
-            <li><strong>PS1 Horror Game:</strong> Browser-based low-poly horror game set in the Philippines.</li>
-            <li><strong>Schedule Sync App:</strong> Pastel desktop planner syncing PPL gym &amp; stream blocks.</li>
-            <li><strong>Python Tooling:</strong> RAG prototypes, CustomTkinter extractors, and video workflows.</li>
+      <div class="bento-col">
+        <section id="projects" class="bento-box">
+          <div class="box-kicker">/ IT Experience &amp; Builds</div>
+          <h2 class="section-heading">Core builds &amp; <span>technical projects.</span></h2>
+          <ul class="bullet-stack">
+            <li><strong>AES-Encrypted File Vault ("Jester's Hat")</strong> – Python &amp; Tkinter cybersecurity vault application with authentication and file encryption/decryption.</li>
+            <li><strong>Social Network Misinformation Cascade Simulation (MODESIM)</strong> – Python simulation modeling bot-driven cascades and AI mitigation.</li>
+            <li><strong>Vulnerability Assessment, Web &amp; Latest Builds</strong> – Kali Linux / GVM (OpenVAS), Burp Suite, MySQL Workbench, React &amp; Vite, plus a browser PS1 horror game set in the Philippines and a pastel schedule sync app.</li>
           </ul>
         </section>
 
-        <section class="tile tile-dark" data-group="all training">
-          <div class="tile-eyebrow">Creator &amp; Gameplay</div>
-          <div class="ring-badge">Freakurr<br />@freakurr</div>
-          <p style="text-align: center;">
-            Competitive Valorant &amp; Minecraft Java creator streaming on TikTok Live.
-          </p>
-          <p style="text-align: center; margin-top: 0.5rem; font-size: 0.78rem;">
-            Ryzen 7 + RTX 4060 · IEM positional audio
-          </p>
+        <section id="goals" class="bento-box">
+          <div class="box-kicker">/ Goals in Life / Dream</div>
+          <div class="halo-wrap">
+            <div class="halo-circle">
+              <span>Security</span>
+              <span>Craft</span>
+              <span>Discipline</span>
+            </div>
+          </div>
+          <ul class="bullet-stack">
+            <li><strong>1.</strong> Grow as a computer science and cybersecurity professional while building impactful software, automation tools, and creative projects.</li>
+            <li><strong>2.</strong> Stay consistent in Push-Pull-Legs training, TikTok Live content creation (@freakurr), and technical craftsmanship.</li>
+          </ul>
         </section>
       </div>
     </div>
 
-    <!-- Bottom Row -->
-    <div class="bottom-wide-row">
-      <section class="tile tile-dark" data-group="all training">
-        <div class="tile-eyebrow">Daily Routine</div>
-        <div class="ppl-row">
-          <div class="ppl-big">PPL<br />Split</div>
-          <p>Squat, bench, and deadlift focus with 6–12 rep accessories and daily consistency.</p>
-        </div>
+    <!-- Lower Bento Row -->
+    <div class="bento-lower-grid">
+      <section class="bento-box">
+        <div class="year-stat">20<br />26</div>
+        <div class="year-caption">Consistency in code, strength &amp; creation.</div>
       </section>
 
-      <section class="tile tile-light" data-group="all dev">
-        <div class="tile-eyebrow">Mindset &amp; Quote</div>
-        <ul class="feature-list" style="margin-top: 0.25rem;">
-          <li>"All battles in life serve to teach us something, even the battles we lose."</li>
-          <li>Web Programming (CF251) · GitHub Pages deployment</li>
-        </ul>
-      </section>
+      <div class="lower-right-stack">
+        <section id="hobbies" class="bento-box">
+          <div class="box-kicker">/ Hobbies &amp; Interests</div>
+          <ul class="bullet-stack">
+            <li><strong>Weightlifting, powerlifting &amp; Push-Pull-Legs (PPL)</strong> daily gym training focused on compound lifts and 6–12 rep accessories.</li>
+            <li><strong>Competitive Valorant (Immortal 3), Minecraft Java Edition &amp; TikTok Live streaming (@freakurr)</strong> on a Ryzen 7 + RTX 4060 setup.</li>
+            <li><strong>Short-form video editing, Python vibecoding, PC builds &amp; Pokémon (Gengar)</strong> themes.</li>
+          </ul>
+        </section>
 
-      <section class="tile tile-purple-glow" data-group="all training dev">
-        <div class="tile-eyebrow">Connect</div>
-        <h2>Let's build <span class="hl-purple">something</span> memorable.</h2>
-        <p>GitHub: CarlrichDC · TikTok Live: @freakurr</p>
-        <button type="button" class="btn-cta" onclick="myFunction()">Test DOM Action →</button>
-      </section>
+        <section class="cta-purple-box">
+          <div>
+            <div class="box-kicker">✦ Next Up</div>
+            <h2>Let's build something <span>extraordinary.</span></h2>
+          </div>
+          <div class="cta-footer-row">
+            <span>Asia Pacific College · CarlrichDC</span>
+            <a href="#gallery">View Gallery ↗</a>
+          </div>
+        </section>
+      </div>
     </div>
 
-    <!-- 3-Card Gallery Row -->
-    <div class="gallery-row">
-      <section class="tile tile-dark gallery-card" data-group="all training">
-        <img src="immo_3.png" alt="Valorant Immortal 3 rank highlight" />
-        <div class="gallery-caption">
-          <h3>Immortal 3</h3>
-          <span>Competitive Valorant</span>
+    <!-- Picture Gallery Section -->
+    <section id="gallery" class="bento-box gallery-section">
+      <div class="box-kicker">/ Picture Gallery</div>
+      <h2 class="section-heading">Visual <span>snapshots.</span></h2>
+      <div class="gallery-grid">
+        <div class="bento-box gallery-tile">
+          <img src="immo_3.png" alt="Valorant Immortal 3 snapshot" />
+          <div class="gallery-label">Immortal 3 · Valorant</div>
         </div>
-      </section>
-
-      <section class="tile tile-dark gallery-card" data-group="all dev training">
-        <img src="setup.jpg" alt="Desktop PC and dual-monitor workstation" />
-        <div class="gallery-caption">
-          <h3>Workstation</h3>
-          <span>Ryzen 7 · RTX 4060 Setup</span>
+        <div class="bento-box gallery-tile">
+          <img src="setup.jpg" alt="PC workstation setup snapshot" />
+          <div class="gallery-label">Workstation · Ryzen 7 &amp; RTX 4060</div>
         </div>
-      </section>
-
-      <section class="tile tile-dark gallery-card" data-group="all training">
-        <img src="stream.jpg" alt="TikTok Live streaming overlay and broadcast" />
-        <div class="gallery-caption">
-          <h3>TikTok Live</h3>
-          <span>@freakurr Broadcasts</span>
+        <div class="bento-box gallery-tile">
+          <img src="stream.jpg" alt="TikTok Live streaming snapshot" />
+          <div class="gallery-label">TikTok Live · @freakurr</div>
         </div>
-      </section>
-    </div>
+      </div>
+    </section>
   </div>
 
   <script src="js/myScript.js"></script>
-  <script src="js/bento-profile.js"></script>
 </body>
 </html>
