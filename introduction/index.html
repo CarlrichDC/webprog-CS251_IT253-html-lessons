@@ -1,48 +1,100 @@
 ﻿<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Carlrich Lauren Nipas Dela Cruz | Personal Profile Bento</title>
+  <link rel="stylesheet" href="css/bento-profile.css" />
 </head>
-<body>
+<body class="bento-body">
+  <div class="bento-shell">
+    <div class="dom-playground">
+      <p id="demo">A Paragraph.</p>
+      <button type="button" class="bento-btn" onclick="myFunction()">Try it</button>
+    </div>
 
-  <p id="demo">A Paragraph.</p>
-  <button type="button" onclick="myFunction()">Try it</button>
-  <h1>Personal Profile Web Page of Carlrich Lauren Nipas Dela Cruz</h1>
+    <main class="bento-grid">
+      <section class="bento-card span-2" data-category="all profile">
+        <div>
+          <span class="badge-tag">Personal Profile</span>
+          <h1>Carlrich Lauren Nipas Dela Cruz</h1>
+          <p>
+            Third-year BSCS-SF (Cybersecurity &amp; Forensics) student at Asia Pacific College
+            in Makati City, based in Parañaque City. Focused on full-stack web builds,
+            Python tooling, security labs, and creator content.
+          </p>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Carlrich / Carl / Chu</span>
+          <span class="pill">BSCS-SF @ APC</span>
+          <span class="pill">Parañaque, PH</span>
+        </div>
+      </section>
 
-  <h2>About Me</h2>
-  <p>3rd-year BSCS-SF student at Asia Pacific College in Para&ntilde;aque City, Philippines, focusing on cybersecurity, software development, fitness, and content creation.</p>
+      <section class="bento-card" data-category="all profile">
+        <div>
+          <span class="badge-tag">Bento Controls</span>
+          <h2>Filter Cards</h2>
+          <p id="themeStatus">Mode: Dark Bento</p>
+        </div>
+        <div class="pill-row">
+          <button type="button" class="filter-btn active" onclick="filterBento('all', this)">All</button>
+          <button type="button" class="filter-btn" onclick="filterBento('tech', this)">Tech</button>
+          <button type="button" class="filter-btn" onclick="filterBento('lifestyle', this)">Lifestyle</button>
+          <button type="button" class="bento-btn" onclick="toggleBentoTheme()">Toggle Theme</button>
+        </div>
+      </section>
 
-  <h2>Education</h2>
-  <ul>
-    <li>BS Computer Science specializing in Cybersecurity and Forensics (BSCS-SF) &ndash; Asia Pacific College</li>
-    <li>Senior High School Graduate &ndash; Universal College of Para&ntilde;aque</li>
-  </ul>
+      <section class="bento-card" data-category="all lifestyle">
+        <div>
+          <span class="badge-tag">Training Split</span>
+          <div class="stat-number">PPL</div>
+          <p>Daily Push-Pull-Legs powerlifting routine built around squat, bench press, deadlift, and 6–12 rep accessories.</p>
+        </div>
+        <div class="pill-row">
+          <span class="pill">Strength</span>
+          <span class="pill">Consistency</span>
+        </div>
+      </section>
 
-  <h2>IT Experience</h2>
-  <ul>
-    <li>Jester&apos;s Hat &ndash; Python &amp; Tkinter AES file encryption project</li>
-    <li>MODESIM &ndash; Python agent-based social network misinformation simulation</li>
-    <li>Security labs and web/database projects using Kali Linux, Greenbone, MySQL, React, and Vite</li>
-  </ul>
+      <section class="bento-card span-2" data-category="all tech">
+        <div>
+          <span class="badge-tag">Development &amp; Security</span>
+          <h2>Stack &amp; Current Builds</h2>
+          <ul class="clean-list">
+            <li><strong>Web &amp; UI:</strong> HTML5, CSS Grid/Flexbox, Bootstrap, React, Vite, Tailwind CSS, PHP, and Python.</li>
+            <li><strong>Databases &amp; Sec:</strong> MySQL Workbench, ERD/EER modeling, Kali Linux, GVM/OpenVAS, and Burp Suite.</li>
+            <li><strong>Active Projects:</strong> Low-poly PS1-style browser horror game set in the Philippines and a desktop schedule sync app.</li>
+          </ul>
+        </div>
+      </section>
 
-  <h2>Hobbies</h2>
-  <ul>
-    <li>Weightlifting, powerlifting, and Push-Pull-Legs (PPL) gym training</li>
-    <li>Competitive Valorant, Minecraft Java Edition, and TikTok Live streaming (@freakurr)</li>
-    <li>Video editing, PC hardware, and Pok&eacute;mon</li>
-  </ul>
+      <section class="bento-card span-2" data-category="all lifestyle">
+        <div>
+          <span class="badge-tag">Gaming &amp; Streaming</span>
+          <h2>Competitive Play &amp; Creator Setup</h2>
+          <p>
+            Competitive Valorant and Minecraft Java Edition player live-streaming on TikTok Live
+            as <strong>Freakurr (@freakurr)</strong>, paired with video editing and custom automation scripts.
+          </p>
+          <div class="pill-row">
+            <span class="pill">Valorant</span>
+            <span class="pill">Minecraft</span>
+            <span class="pill">TikTok @freakurr</span>
+            <span class="pill">Ryzen 7 + RTX 4060</span>
+          </div>
+        </div>
+      </section>
 
-  <h2>Goals In Life / Dream</h2>
-  <p>Grow as a computer science and cybersecurity professional, build impactful software and creative projects, and stay consistent in fitness and tech.</p>
+      <footer class="bento-card span-full" data-category="all profile">
+        <p style="margin: 0;">
+          "All battles in life serve to teach us something, even the battles we lose." — Course: Web Programming (CF251)
+        </p>
+      </footer>
+    </main>
+  </div>
 
-  <h2>Picture Gallery</h2>
-    <p><img src="gym.jpg" alt="Carlrich Lauren Nipas Dela Cruz gym mirror photo" width="320"></p>
-    <p><img src="setup.jpg" alt="Dual-monitor streaming and gaming desk setup" width="320"></p>
-    <p><img src="immo_3.png" alt="Valorant Immortal 3 rank screen" width="320"></p>
-    <p><img src="stream.jpg" alt="Livestream overlay and gameplay view" width="320"></p>
   <script src="js/myScript.js"></script>
+  <script src="js/bento-profile.js"></script>
 </body>
 </html>
-
