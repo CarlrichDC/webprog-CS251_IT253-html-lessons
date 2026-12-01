@@ -1,0 +1,243 @@
+/* Wk04 Day 02 Task 02 - Responsive Web Design (RWD) CSS */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  margin: 0;
+  padding: clamp(14px, 3vw, 28px) clamp(12px, 3vw, 24px) 44px;
+  font-family: "Segoe UI", Arial, Helvetica, sans-serif;
+  line-height: 1.55;
+  background-color: #0b0714;
+  color: #f5f2ff;
+  overflow-x: hidden;
+}
+
+.rwd-wrapper {
+  width: min(100%, 1080px);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(12px, 2vw, 18px);
+}
+
+.rwd-panel {
+  background-color: #161024;
+  border: 1px solid #352459;
+  border-radius: 14px;
+  padding: clamp(16px, 2.5vw, 24px);
+}
+
+.rwd-header {
+  grid-column: 1 / -1;
+  border-left: 5px solid #e11d48;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.rwd-title-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.rwd-title {
+  margin: 0;
+  font-size: clamp(1.25rem, 2.6vw, 1.85rem);
+  line-height: 1.2;
+  color: #ffffff;
+}
+
+.rwd-pill {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #fda4af;
+  background-color: #2d1029;
+  border: 1px solid #be123c;
+  padding: 5px 10px;
+  border-radius: 999px;
+}
+
+.rwd-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.rwd-nav a {
+  text-decoration: none;
+  color: #f3e8ff;
+  background-color: #23183b;
+  border: 1px solid #4c337d;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: clamp(0.78rem, 1.2vw, 0.9rem);
+  font-weight: 600;
+}
+
+.rwd-nav a:hover,
+.rwd-nav a:focus-visible {
+  background-color: #36235c;
+  border-color: #fb7185;
+  color: #ffffff;
+}
+
+.rwd-about {
+  grid-column: span 6;
+}
+
+.rwd-goals {
+  grid-column: span 6;
+}
+
+.rwd-edu {
+  grid-column: span 4;
+}
+
+.rwd-exp {
+  grid-column: span 4;
+}
+
+.rwd-hobbies {
+  grid-column: span 4;
+}
+
+.rwd-gallery-box {
+  grid-column: 1 / -1;
+}
+
+.rwd-heading {
+  margin: 0 0 10px 0;
+  font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  color: #fb7185;
+}
+
+.rwd-copy,
+.rwd-list {
+  margin: 0;
+  font-size: clamp(0.88rem, 1.2vw, 0.98rem);
+  color: #e4dcf7;
+}
+
+.rwd-list {
+  padding-left: 20px;
+}
+
+.rwd-list li {
+  margin-bottom: 6px;
+}
+
+.rwd-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+  gap: clamp(12px, 1.8vw, 16px);
+  margin-top: 12px;
+}
+
+.rwd-photo-card {
+  background-color: #1f1633;
+  border: 1px solid #432c70;
+  border-radius: 10px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.rwd-img {
+  max-width: 100%;
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 8px;
+  display: block;
+}
+
+.rwd-caption {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #d8c8f8;
+  word-break: break-word;
+}
+
+.rwd-footer {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.82rem;
+  color: #b5a6d6;
+}
+
+.rwd-footer a {
+  color: #fb7185;
+  text-decoration: none;
+}
+
+/* Tablet breakpoint */
+@media (max-width: 900px) {
+  .rwd-about,
+  .rwd-goals {
+    grid-column: 1 / -1;
+  }
+
+  .rwd-edu,
+  .rwd-exp,
+  .rwd-hobbies {
+    grid-column: span 6;
+  }
+
+  .rwd-hobbies {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Mobile breakpoint */
+@media (max-width: 600px) {
+  body {
+    padding: 12px;
+  }
+
+  .rwd-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .rwd-header,
+  .rwd-about,
+  .rwd-goals,
+  .rwd-edu,
+  .rwd-exp,
+  .rwd-hobbies,
+  .rwd-gallery-box,
+  .rwd-footer {
+    grid-column: 1 / -1;
+  }
+
+  .rwd-nav {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .rwd-nav a {
+    text-align: center;
+  }
+
+  .rwd-img {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+}
